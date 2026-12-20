@@ -1,0 +1,40 @@
+/* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+
+:root {
+  /* Шрифты */
+  --font-main: 'Inter-Variable', Arial, sans-serif;
+  --font-accent: 'PressStart2P-Regular', 'Courier New', monospace;
+
+  /* Цвета (исходное состояние — светлая схема, остальное в themes.css) */
+  --main-color: #000;
+  --bg-color: #fff;
+  --accent-color: var(--main-color);
+  --heart-hover: #000;
+  --button-text-color: #fff;
+  --button-slide-color: #000;
+  --label-stroke-color: #000;
+  --label-fill-color: #fff;
+  --contour-color: var(--main-color);
+  --animation-fill-color: #f00;
+  --backdrop-color: rgb(0 0 0 / 70%);
+
+  /* Начертания вариативного шрифта */
+  --card-font-weight: 400;
+  --card-title-font-weight: 700;
+
+  /* Резиновая ширина блоков */
+  --block-width: clamp(320px, 141px + 55.88vw, 700px);
+  --space-block: clamp(20px, 8px + 3.5vw, 40px);
+
+  /* Фон страницы */
+  --bg-image:
+    repeating-linear-gradient(to right, #d3d3d3 0, #d3d3d3 2px, transparent 2px, transparent 4px),
+    repeating-linear-gradient(to bottom, #d3d3d3 0, #d3d3d3 2px, transparent 2px, transparent 4px),
+    linear-gradient(to bottom, #e7e7e7 0.01%, #1a1a1a);
+}
+
+@media (width <= 375px) {
+  :root {
+    --space-block: 20px;
+  }
+}

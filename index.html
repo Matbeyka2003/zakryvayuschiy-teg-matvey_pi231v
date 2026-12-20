@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Закрывающий тег</title>
+    <meta
+      name="description"
+      content="Проектная работа «Закрывающий тег»: путь студента через курс по фронтенд-разработке в восьми карточках."
+    />
+    <link rel="icon" href="./images/favicon.ico" sizes="any" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/favicon.png" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/themes.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/animations.css" />
+    <script src="./scripts/set-theme.js"></script>
+  </head>
+  <body class="page">
+    <header class="header">
+      <div class="header__inner block-width">
+        <nav class="theme-menu" aria-label="Переключение темы">
+          <ul class="theme-menu__list">
+            <li><button class="theme-menu__button" type="button" data-theme="light">День</button></li>
+            <li><button class="theme-menu__button" type="button" data-theme="auto">Авто</button></li>
+            <li><button class="theme-menu__button" type="button" data-theme="dark">Ночь</button></li>
+          </ul>
+        </nav>
+        <p class="header__logo" aria-hidden="true">&lt;/&gt;</p>
+        <h1 class="header__title">&lt;закрывающий тег&gt;</h1>
+        <p class="header__subtitle">
+          Восемь состояний на пути через курс по фронтенду: от первой
+          строки HTML до анимированного сердца.
+        </p>
+      </div>
+    </header>
+    <main class="main">
+      <ul class="cards block-width">
+        <li class="card">
+          <article class="card__inner">
+            <div class="card__image-wrapper">
+              <picture>
+                <source media="(width <= 500px)" srcset="./images/boredom-m.avif" type="image/avif" />
+                <source media="(width <= 500px)" srcset="./images/boredom-m.webp" type="image/webp" />
+                <source srcset="./images/boredom-d.avif" type="image/avif" />
+                <source srcset="./images/boredom-d.webp" type="image/webp" />
+                <img
+                  class="card__image card__image_type_boredom"
+                  src="./images/boredom-d.jpg"
+                  srcset="./images/boredom-m.jpg 371w, ./images/boredom-d.jpg 700w"
+                  sizes="(width <= 500px) 100vw, 700px"
+                  width="700"
+                  height="700"
+                  alt="Иллюстрация к состоянию «Скука»"
+                  loading="eager"
+                />
+              </picture>
+              <span class="card__label" aria-hidden="true">Скука</span>
+            </div>
+            <h2 class="card__title">Скука</h2>
+            <p class="card__text">Первые уроки казались простыми: теги, списки, картинки. Скучно не было, было спокойно — как перед длинной дорогой.</p>
+            <div class="card__actions">
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+              <button class="card__icon-button" type="button" aria-label="Поставить лайк: Скука">
+                  <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                    <g class="heart">
+                      <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" fill="var(--contour-color)" />
+                      <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" fill="transparent" />
+                      <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" fill="transparent" />
+                    </g>
+                    <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="var(--animation-fill-color)" />
+                  </svg>
+              </button>
+            </div>
+          </article>
+        </li>
+        <li class="card">
+          <article class="card__inner">
+            <div class="card__image-wrapper">
+              <picture>
+                <source media="(width <= 500px)" srcset="./images/embarrassment-m.avif" type="image/avif" />
+                <source media="(width <= 500px)" srcset="./images/embarrassment-m.webp" type="image/webp" />
+                <source srcset="./images/embarrassment-d.avif" type="image/avif" />
+                <source srcset="./images/embarrassment-d.webp" type="image/webp" />
+                <img
+                  class="card__image card__image_type_embarrassment"
+                  src="./images/embarrassment-d.jpg"
+                  srcset="./images/embarrassment-m.jpg 371w, ./images/embarrassment-d.jpg 700w"
+                  sizes="(width <= 500px) 100vw, 700px"
+                  width="700"
+                  height="700"
+                  alt="Иллюстрация к состоянию «Смущение»"
+                  loading="lazy"
+                />
+              </picture>
+              <span class="card__label" aria-hidden="true">Смущение</span>
+            </div>
+            <h2 class="card__title">Смущение</h2>
+            <p class="card__text">Когда вёрстка «поехала» в самом неожиданном месте, пришлось признать: я не всё понимаю. И это нормально — на то и учёба.</p>
+            <div class="card__actions">
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+              <button class="card__icon-button" type="button" aria-label="Поставить лайк: Смущение">
+                  <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                    <g class="heart">
+                      <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" fill="var(--contour-color)" />
+                      <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" fill="transparent" />
+                      <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" fill="transparent" />
+                    </g>
+                    <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="var(--animation-fill-color)" />
+                  </svg>
+              </button>
+            </div>
+          </article>
+        </li>
+        <li class="card">
+          <article class="card__inner">
+            <div class="card__image-wrapper">
+              <picture>
+                <source media="(width <= 500px)" srcset="./images/expectations-m.avif" type="image/avif" />
+                <source media="(width <= 500px)" srcset="./images/expectations-m.webp" type="image/webp" />
+                <source srcset="./images/expectations-d.avif" type="image/avif" />
+                <source srcset="./images/expectations-d.webp" type="image/webp" />
+                <img
+                  class="card__image card__image_type_expectations"
+                  src="./images/expectations-d.jpg"
+                  srcset="./images/expectations-m.jpg 371w, ./images/expectations-d.jpg 700w"
+                  sizes="(width <= 500px) 100vw, 700px"
+                  width="700"
+                  height="700"
+                  alt="Иллюстрация к состоянию «Ожидания»"
+                  loading="lazy"
+                />
+              </picture>
+              <span class="card__label" aria-hidden="true">Ожидания</span>
+            </div>
+            <h2 class="card__title">Ожидания</h2>
+            <p class="card__text">Хотелось сразу собирать красивые сайты. Оказалось, что красота начинается с аккуратной структуры и понятных названий классов.</p>
+            <div class="card__actions">
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+              <button class="card__icon-button" type="button" aria-label="Поставить лайк: Ожидания">
+                  <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                    <g class="heart">
+                      <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" fill="var(--contour-color)" />
+                      <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" fill="transparent" />
+                      <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" fill="transparent" />
+                    </g>
+                    <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="var(--animation-fill-color)" />
+                  </svg>
+              </button>
+            </div>
+          </article>
+        </li>
+        <li class="card">
+          <article class="card__inner">
+            <div class="card__image-wrapper">
+              <picture>
+                <source media="(width <= 500px)" srcset="./images/loneliness-m.avif" type="image/avif" />
+                <source media="(width <= 500px)" srcset="./images/loneliness-m.webp" type="image/webp" />
+                <source srcset="./images/loneliness-d.avif" type="image/avif" />
+                <source srcset="./images/loneliness-d.webp" type="image/webp" />
+                <img
+                  class="card__image card__image_type_loneliness"
+                  src="./images/loneliness-d.jpg"
+                  srcset="./images/loneliness-m.jpg 371w, ./images/loneliness-d.jpg 700w"
+                  sizes="(width <= 500px) 100vw, 700px"
+                  width="700"
+                  height="700"
+                  alt="Иллюстрация к состоянию «Одиночество»"
+                  loading="lazy"
+                />
+              </picture>
+              <span class="card__label" aria-hidden="true">Одиночество</span>
+            </div>
+            <h2 class="card__title">Одиночество</h2>
+            <p class="card__text">Бывают вечера, когда ты и ошибка в консоли — вдвоём. Помогают чат группы, документация и умение сделать паузу.</p>
+            <div class="card__actions">
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+              <button class="card__icon-button" type="button" aria-label="Поставить лайк: Одиночество">
+                  <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                    <g class="heart">
+                      <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" fill="var(--contour-color)" />
+                      <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" fill="transparent" />
+                      <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" fill="transparent" />
+                    </g>
+                    <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="var(--animation-fill-color)" />
+                  </svg>
+              </button>
+            </div>
+          </article>
+        </li>
+        <li class="card">
+          <article class="card__inner">
+            <div class="card__image-wrapper">
+              <picture>
+                <source media="(width <= 500px)" srcset="./images/optimality-m.avif" type="image/avif" />
+                <source media="(width <= 500px)" srcset="./images/optimality-m.webp" type="image/webp" />
+                <source srcset="./images/optimality-d.avif" type="image/avif" />
+                <source srcset="./images/optimality-d.webp" type="image/webp" />
+                <img
+                  class="card__image card__image_type_optimality"
+                  src="./images/optimality-d.jpg"
+                  srcset="./images/optimality-m.jpg 371w, ./images/optimality-d.jpg 700w"
+                  sizes="(width <= 500px) 100vw, 700px"
+                  width="700"
+                  height="700"
+                  alt="Иллюстрация к состоянию «Баланс»"
+                  loading="lazy"
+                />
+              </picture>
+              <span class="card__label" aria-hidden="true">Баланс</span>
+            </div>
+            <h2 class="card__title">Оптимальность</h2>
+            <p class="card__text">Постепенно пришло понимание, что лучше решение, которое проще: меньше обёрток, меньше кода, больше смысла.</p>
+            <div class="card__actions">
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+              <button class="card__icon-button" type="button" aria-label="Поставить лайк: Баланс">
+                  <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                    <g class="heart">
+                      <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" fill="var(--contour-color)" />
+                      <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" fill="transparent" />
+                      <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" fill="transparent" />
+                    </g>
+                    <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="var(--animation-fill-color)" />
+                  </svg>
+              </button>
+            </div>
+          </article>
+        </li>
+        <li class="card">
+          <article class="card__inner">
+            <div class="card__image-wrapper">
+              <picture>
+                <source media="(width <= 500px)" srcset="./images/rest-m.avif" type="image/avif" />
+                <source media="(width <= 500px)" srcset="./images/rest-m.webp" type="image/webp" />
+                <source srcset="./images/rest-d.avif" type="image/avif" />
+                <source srcset="./images/rest-d.webp" type="image/webp" />
+                <img
+                  class="card__image card__image_type_rest"
+                  src="./images/rest-d.jpg"
+                  srcset="./images/rest-m.jpg 371w, ./images/rest-d.jpg 700w"
+                  sizes="(width <= 500px) 100vw, 700px"
+                  width="700"
+                  height="700"
+                  alt="Иллюстрация к состоянию «Отдых»"
+                  loading="lazy"
+                />
+              </picture>
+              <span class="card__label" aria-hidden="true">Отдых</span>
+            </div>
+            <h2 class="card__title">Отдых</h2>
+            <p class="card__text">Усталость тоже часть пути. Короткая прогулка или чашка чая нередко решают баг быстрее, чем час упорного поиска.</p>
+            <div class="card__actions">
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+              <button class="card__icon-button" type="button" aria-label="Поставить лайк: Отдых">
+                  <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                    <g class="heart">
+                      <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" fill="var(--contour-color)" />
+                      <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" fill="transparent" />
+                      <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" fill="transparent" />
+                    </g>
+                    <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="var(--animation-fill-color)" />
+                  </svg>
+              </button>
+            </div>
+          </article>
+        </li>
+        <li class="card">
+          <article class="card__inner">
+            <div class="card__image-wrapper">
+              <picture>
+                <source media="(width <= 500px)" srcset="./images/unicorn-m.avif" type="image/avif" />
+                <source media="(width <= 500px)" srcset="./images/unicorn-m.webp" type="image/webp" />
+                <source srcset="./images/unicorn-d.avif" type="image/avif" />
+                <source srcset="./images/unicorn-d.webp" type="image/webp" />
+                <img
+                  class="card__image card__image_type_unicorn"
+                  src="./images/unicorn-d.jpg"
+                  srcset="./images/unicorn-m.jpg 371w, ./images/unicorn-d.jpg 700w"
+                  sizes="(width <= 500px) 100vw, 700px"
+                  width="700"
+                  height="700"
+                  alt="Иллюстрация к состоянию «Магия»"
+                  loading="lazy"
+                />
+              </picture>
+              <span class="card__label" aria-hidden="true">Магия</span>
+            </div>
+            <h2 class="card__title">Магия</h2>
+            <p class="card__text">Момент, когда анимация сердца заработала с первого раза, ощущается как маленькое чудо. Ради таких моментов и стоит учиться.</p>
+            <div class="card__actions">
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+              <button class="card__icon-button" type="button" aria-label="Поставить лайк: Магия">
+                  <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                    <g class="heart">
+                      <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" fill="var(--contour-color)" />
+                      <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" fill="transparent" />
+                      <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" fill="transparent" />
+                    </g>
+                    <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="var(--animation-fill-color)" />
+                  </svg>
+              </button>
+            </div>
+          </article>
+        </li>
+        <li class="card">
+          <article class="card__inner">
+            <div class="card__image-wrapper">
+              <picture>
+                <source media="(width <= 500px)" srcset="./images/walking-m.avif" type="image/avif" />
+                <source media="(width <= 500px)" srcset="./images/walking-m.webp" type="image/webp" />
+                <source srcset="./images/walking-d.avif" type="image/avif" />
+                <source srcset="./images/walking-d.webp" type="image/webp" />
+                <img
+                  class="card__image card__image_type_walking"
+                  src="./images/walking-d.jpg"
+                  srcset="./images/walking-m.jpg 371w, ./images/walking-d.jpg 700w"
+                  sizes="(width <= 500px) 100vw, 700px"
+                  width="700"
+                  height="700"
+                  alt="Иллюстрация к состоянию «Движение»"
+                  loading="lazy"
+                />
+              </picture>
+              <span class="card__label" aria-hidden="true">Движение</span>
+            </div>
+            <h2 class="card__title">Движение</h2>
+            <p class="card__text">Курс не заканчивается на закрывающем теге. Впереди JavaScript, API и проекты побольше — и я продолжаю идти.</p>
+            <div class="card__actions">
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+              <button class="card__icon-button" type="button" aria-label="Поставить лайк: Движение">
+                  <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                    <g class="heart">
+                      <path class="contour" d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z" fill="var(--contour-color)" />
+                      <path class="main-body" d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z" fill="transparent" />
+                      <path class="core" d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z" fill="transparent" />
+                    </g>
+                    <path class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="var(--animation-fill-color)" />
+                  </svg>
+              </button>
+            </div>
+          </article>
+        </li>
+      </ul>
+      <button class="button save-button" type="button">
+        <svg class="button__icon" width="29" height="29" aria-hidden="true" focusable="false">
+          <use href="./svg/floppy.svg#floppy"></use>
+        </svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+    </main>
+    <dialog class="dialog" aria-labelledby="dialog-title">
+      <picture class="dialog__picture">
+        <source media="(width <= 500px)" srcset="./images/car-image-mobile.avif" type="image/avif" />
+        <source media="(width <= 500px)" srcset="./images/car-image-mobile.webp" type="image/webp" />
+        <source srcset="./images/car-image-desctop.avif" type="image/avif" />
+        <source srcset="./images/car-image-desctop.webp" type="image/webp" />
+        <img
+          class="dialog__image"
+          src="./images/car-image-desctop.png"
+          width="700"
+          height="700"
+          alt="Пиксельный автомобиль, уезжающий вдаль"
+        />
+      </picture>
+      <div class="dialog__content">
+        <h2 class="dialog__title" id="dialog-title">Сохранено!</h2>
+        <p class="dialog__text">
+          Этот путь останется с вами. Тег закрыт, а учёба продолжается.
+        </p>
+        <button class="button dialog__close-button" type="button">
+          <span class="button__text">ОК</span>
+        </button>
+      </div>
+    </dialog>
+    <script src="./scripts/like.js"></script>
+    <script src="./scripts/dialog.js"></script>
+  </body>
+</html>
